@@ -1,0 +1,10 @@
+play/
+staging/
+tools/me3/
+tools/*.zip
+baseline.csv
+scratch/
+dist/
+installer/me3-windows-amd64.zip
+__pycache__/
+docs/2026-*

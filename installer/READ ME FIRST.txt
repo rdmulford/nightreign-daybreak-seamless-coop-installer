@@ -1,0 +1,20 @@
+NIGHTREIGN DAYBREAK CO-OP
+
+You need: Nightreign and The Forsaken Hollows DLC on Steam, a free Nexus Mods
+account, and about 15 GB free.
+
+1. Right-click the zip, choose Extract All, and open the new folder.
+2. Double-click "Install Daybreak Co-op".
+   If Windows shows "Windows protected your PC", click More info, then Run anyway.
+3. Mods you already have show as Ready. For the others, click Open page, sign in
+   to Nexus, and download the file named in the window. Leave files in Downloads.
+4. When every mod says Ready, click Install.
+5. Play from the "Nightreign Daybreak Co-op" shortcut on your desktop.
+
+Your normal Nightreign, your other co-op setup, and their saves are not changed.
+Daybreak keeps its own save.
+
+If a co-op game has bugs, do not report them to the Daybreak team. They do not
+support playing this way.
+
+To remove it: open the install folder and run "Uninstall Daybreak Co-op".

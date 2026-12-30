@@ -1,0 +1,57 @@
+# Nightreign Daybreak Co-op: Daybreak played through Seamless Co-op, for up to 6 players.
+# Everyone in the group needs the same copy of this file.
+profileVersion = "v1"
+savefile = "NR0000.db2"    # its own save, separate from .sl2 (normal game) and .co2 (Seamless)
+start_online = false
+disable_arxan = true
+
+[[supports]]
+game = "nightreign"
+
+# --- Game files. Later packages win where two contain the same file.
+[[packages]]
+id = "daybreak"
+path = 'mod'
+
+[[packages]]
+id = "sixui"
+path = 'SixUI/mod'
+load_after = [{id = "daybreak", optional = false}]
+
+[[packages]]
+id = "sixui_daybreak"
+path = 'SixUI-Daybreak/mod'
+load_after = [{id = "daybreak", optional = false}, {id = "sixui", optional = false}]
+
+# --- DLLs that load before the game starts.
+[[natives]]
+path = 'dll/SeamlessCoop/nrsc.dll'
+load_early = true
+
+[[natives]]
+path = 'dll/custom_drop_fxrs.dll'
+load_early = true
+
+[[natives]]
+path = 'dll/unlock_wwise_states_nr.dll'
+load_early = true
+
+[[natives]]
+path = 'tools/ChanceSetter.dll'
+load_early = true
+
+# --- Fixes and menus for players 4 to 6.
+[[natives]]
+path = 'dll/RevenantFix/RevenantFix.dll'
+
+[[natives]]
+path = 'dll/LilyHook.dll'
+load_after = [{id = "RevenantFix.dll", optional = false}]
+
+[[natives]]
+path = 'SixUI/dll/SixUI.dll'
+load_after = [{id = "RevenantFix.dll", optional = false}, {id = "LilyHook.dll", optional = false}]
+
+[[natives]]
+path = 'SixUI/dll/SixCut.dll'
+load_after = [{id = "SixUI.dll", optional = false}]
